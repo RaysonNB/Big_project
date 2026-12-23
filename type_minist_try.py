@@ -26,9 +26,9 @@ test_loader = torch.utils.data.DataLoader(
                    ])),
     batch_size=BATCH_SIZE, shuffle=True)
 #
-class Nigganet(nn.Module):
+class MnistNet(nn.Module):
     def __init__(self):
-        super(Nigganet, self).__init__()
+        super(MnistNet, self).__init__()
 
         self.conv1 = nn.Conv2d(1, 10, 5)
         self.conv2 = nn.Conv2d(10, 20, 3)
@@ -50,7 +50,7 @@ class Nigganet(nn.Module):
         out = F.log_softmax(out, dim=1)
         return out
 
-model = Nigganet().to(DEVICE)
+model = MnistNet().to(DEVICE)
 optimizer = optim.Adam(model.parameters())
 
 def train(model, device, train_loader, optimizer, epoch):

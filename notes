@@ -20,11 +20,11 @@ train_loader = torch.utils.data.DataLoader(...)：這行程式碼建立了一個
 
 test_loader = torch.utils.data.DataLoader(...)：這行程式碼建立了一個 DataLoader 物件，用於載入測試資料集。同樣，該資料集是 MNIST，並進行了轉換操作。
 
-class Nigganet(nn.Module):：這行程式碼定義了一個名為 Nigganet 的網路模型，並繼承了 nn.Module。
+class MnistNet(nn.Module):：這行程式碼定義了一個名為 MnistNet 的網路模型，並繼承了 nn.Module。
 
 def forward(self, x):：這行程式碼定義了網路模型的前向傳播函數。
 
-model = Nigganet().to(DEVICE)：這行程式碼創建了一個 Nigganet 的實例，並將其移至指定的裝置。
+model = MnistNet().to(DEVICE)：這行程式碼創建了一個 MnistNet 的實例，並將其移至指定的裝置。
 
 optimizer = optim.Adam(model.parameters())：這行程式碼創建了一個 Adam 優化器，並將網路模型的參數傳遞給它。
 
